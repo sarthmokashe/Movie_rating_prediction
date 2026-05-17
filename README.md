@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Movie Rating Prediction 🎬
 
 This project predicts movie ratings using Machine Learning techniques and IMDb movie data.
@@ -41,3 +42,7 @@ The trained model predicts movie ratings based on movie features.
 
 ## 👨‍💻 Author
 Sarth Vishal Mokashe
+=======
+# Movie_rating_prediction
+A Machine Learning project for predicting movie ratings using data analysis, feature engineering, visualization, and regression techniques with Python and Scikit-learn.
+>>>>>>> 559d3a36eee06e846ee13a329e32877591801a06
